@@ -95,6 +95,7 @@ let
     libxscrnsaver
     libxkbfile
     libxcb
+    libXt
   ];
 
   runtimePath = [
