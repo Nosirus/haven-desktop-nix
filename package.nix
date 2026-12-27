@@ -43,6 +43,7 @@
   zenity,
   xdg-utils,
   xdg-user-dirs,
+  libXt,
 }:
 
 let
