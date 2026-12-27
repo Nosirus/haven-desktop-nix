@@ -40,10 +40,10 @@
   libxscrnsaver,
   libxkbfile,
   libxcb,
+  libXt,
   zenity,
   xdg-utils,
   xdg-user-dirs,
-  libXt,
 }:
 
 let
